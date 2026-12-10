@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTI Parts Store - Entrega Final</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
+    <script src="./js/storage.js" defer></script>
+    <script src="./js/ui.js" defer></script>
+    <script src="./js/main.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <div class="header-brand">
+            <img src="./assets/gti-badge.png" alt="Emblema GTI" class="brand-logo">
+            <h1>Golf GTI Mk6 - Cotizador y Carrito de Piezas</h1>
+        </div>
+    </header>
+
+    <main class="layout-principal">
+        <section class="panel-catalogo">
+            <div class="barra-controles">
+                <input type="text" id="inputBusqueda" placeholder="Buscar por nombre o categoria...">
+                <select id="selectCategoria">
+                    <option value="todas">Todas las categorias</option>
+                    <option value="Motor">Motor</option>
+                    <option value="Escape">Escape</option>
+                    <option value="Encendido">Encendido</option>
+                    <option value="Admision">Admision</option>
+                    <option value="Refrigeracion">Refrigeracion</option>
+                </select>
+            </div>
+
+            <h2>Catalogo de Componentes</h2>
+            <p id="estadoCarga" class="estado-carga">Cargando catalogo...</p>
+            <div id="contenedorCatalogo" class="grid-catalogo"></div>
+        </section>
+
+        <aside class="panel-carrito">
+            <h2>Carrito / Cotizacion</h2>
+            <div id="contenedorCarrito" class="lista-carrito"></div>
+
+            <div class="resumen-compra">
+                <p>Unidades seleccionadas: <strong id="totalUnidades">0</strong></p>
+                <p class="total-final">Total: <strong id="totalCotizacion">$0</strong></p>
+            </div>
+
+            <div class="acciones-carrito">
+                <button type="button" id="btnConfirmarCompra" class="btn-confirmar">Confirmar Pedido</button>
+                <button type="button" id="btnVaciarCarrito" class="btn-vaciar">Vaciar Carrito</button>
+            </div>
+        </aside>
+    </main>
+</body>
+</html>
